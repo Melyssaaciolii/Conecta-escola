@@ -1,0 +1,366 @@
+ * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F4F2FF;
+    font-family: Arial, sans-serif;
+    color: #35296C;
+}
+
+header {
+    background-color: #5745A4;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 18px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.boas-vindas {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.boas-vindas h2 {
+    font-size: 30px;
+}
+
+.boas-vindas p {
+    color: #625B78;
+    font-size: 18px;
+}
+
+.cartoes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cartao {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1 1 220px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+.cartao h3 {
+    color: #5745A4;
+}
+
+.cartao p {
+    color: #625B78;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #625B78;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 12px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 24px;
+    }
+}
+
+#botao-menu {
+    background-color: #ffffff;
+    color: #55419b;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#botao-menu:hover {
+    background-color: #e9e2ff;
+    transform: scale(1.05);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 20px 40px;
+}
+
+#menu-principal {
+    display: none;
+}
+
+#menu-principal.aberto {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 20px;
+    width: 230px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+#menu-principal a {
+    display: block;
+    color: #35265f;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+#menu-principal a:hover {
+    background-color: #eee8ff;
+    color: #55419b;
+}
+
+#menu-principal.aberto {
+    gap: 4px;
+    padding: 10px;
+    width: 240px;
+    align-items: stretch;
+    text-align: left;
+}
+
+#menu-principal a {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 14px;
+    margin: 0;
+    line-height: 1.4;
+    text-align: left;
+}
+
+#menu-principal.aberto {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.secao {
+    background-color: #ffffff;
+    margin-top: 35px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #0000000d;
+    scroll-margin-top: 25px;
+}
+
+.secao h2 {
+    color: #5745A4;
+    margin-top: 0;
+    font-size: 26px;
+}
+
+.secao p {
+    color: #625B78;
+    line-height: 1.6;
+}
+
+.lista-informacoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.item-informacao {
+    background-color: #F4F2FF;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 4px solid #5745A4;
+}
+
+.item-informacao h3 {
+    color: #5745A4;
+    margin-top: 12px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: #E7E0FF;
+    color: #5745A4;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.cartao {
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #5745A425;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 700px;
+    margin-top: 25px;
+}
+
+label {
+    font-weight: bold;
+    color: #35296C;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8D1EF;
+    border-radius: 8px;
+    background-color: #FAF9FF;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #35296C;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #8A76D1;
+    border-color: #5745A4;
+}
+
+textarea {
+    resize: vertical;
+}
+
+#dia-semana {
+    display: block;
+    max-width: 300px;
+    margin-top: 10px;
+}
+
+.formulario button {
+    background-color: #5745A4;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #403080;
+}
+
+.formulario p[role="status"] {
+    color: #287745;
+    font-weight: bold;
+}
+
+small {
+    color: #625B78;
+    line-height: 1.5;
+}
+
+
+a:focus-visible,
+button:focus-visible,
+.cartao:focus-visible {
+    outline: 3px solid #8A76D1;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+        margin: 0;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .secao {
+        padding: 20px;
+        margin-top: 25px;
+    }
+
+    .secao h2 {
+        font-size: 22px;
+    }
+
+    .lista-informacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .cartoes {
+        flex-direction: column;
+    }
+
+    .cartao {
+        flex: 1 1 auto;
+    }
+
+    #menu-principal.aberto {
+        right: 10px;
+        max-width: calc(100vw - 20px);
+    }
+
+}
+

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta escola</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+     <header>
+        <h1>Conecta Escola</h1>
+        <button id="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">  
+          ☰
+        </button>
+
+        <nav id="menu-principal">
+            <a href="#inicio">Início</a>
+            <a href="#agenda">Agenda</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#comunicados">Comunicados</a>
+            <a href="#escola-em-dia">Escola em Dia</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#voz-do-estudante">Voz do Estudante</a>
+            <a href="#justificativas">Justificativas</a>
+            <a href="#criadoras">Sobre as Criadoras</a>
+        </nav>
+    </header>
+
+    <main id="inicio">
+
+        <section class="boas-vindas">
+            <h2>Bem-vindos ao Conecta Escola!</h2>
+            <p>Sua escola em um só lugar.</p>
+        </section>
+
+        <section class="cartoes">
+            
+            <article class="cartao" id="Agenda">
+                <h3>Agenda</h3>
+                <p>Confira os próximos eventos.</p>
+            </article>
+
+            <article class="cartao" id="Cardápio">
+                <h3>Cardápio</h3>
+                <p>Veja as refeições do dia.</p>
+            </article>
+
+            <article class="cartao" id="Comunicados"> 
+                <h3>Comunicados</h3>
+                <p>Fique por dentro dos avisos.</p>
+            </article>
+
+            <article class="cartao" id="Escola em dia">
+                <h3>Escola em dia</h3>
+                <p>Ajude a melhorar nossa escola.</p> 
+            </article>
+
+        </section>
+
+         <div class="lista-informacoes">
+                <article class="item-informacao">
+                    <span class="etiqueta">Avaliações</span>
+                    <h3>Provas de recuperação</h3>
+                    <p>Consulte o calendário de avaliações da escola.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <span class="etiqueta">Atividades</span>
+                    <h3>Entrega de trabalhos</h3>
+                    <p>Fique atento aos prazos de entrega.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <span class="etiqueta">Calendário</span>
+                    <h3>Encerramento do ano letivo</h3>
+                    <p>Acompanhe as orientações da coordenação.</p>
+                </article>
+            </div>
+        </section>
+
+          <section id="cardapio" class="secao">
+            <h2>Cardápio Escolar</h2>
+            <p>Confira as refeições oferecidas durante a semana.</p>
+
+            <label for="dia-semana">Selecione o dia:</label>
+
+            <select id="dia-semana">
+                <option value="segunda">Segunda-feira</option>
+                <option value="terca">Terça-feira</option>
+                <option value="quarta">Quarta-feira</option>
+                <option value="quinta">Quinta-feira</option>
+                <option value="sexta">Sexta-feira</option>
+            </select>
+
+            <div class="lista-informacoes">
+                <article class="item-informacao">
+                    <h3>☕ Lanche da manhã</h3>
+                    <p id="lanche-manha">Cuscuz com ovos e suco.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <h3>🍽️ Almoço</h3>
+                    <p id="almoco">Arroz, feijão, frango e salada.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <h3>🍎 Lanche da tarde</h3>
+                    <p id="lanche-tarde">Frutas e iogurte.</p>
+                </article>
+            </div>
+
+            <small>Cardápio ilustrativo para demonstração do projeto.</small>
+        </section>
+
+          <section id="comunicados" class="secao">
+            <h2>Comunicados Escolares</h2>
+            <p>Fique por dentro dos principais avisos da escola.</p>
+
+            <div class="lista-informacoes">
+                <article class="item-informacao">
+                    <span class="etiqueta">Importante</span>
+                    <h3>Avaliações escolares</h3>
+                    <p>Confira os horários das próximas avaliações.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <span class="etiqueta">Coordenação</span>
+                    <h3>Frequência escolar</h3>
+                    <p>Lembre-se de justificar suas ausências.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <span class="etiqueta">Informativo</span>
+                    <h3>Calendário escolar</h3>
+                    <p>Acompanhe as atividades e os eventos da escola.</p>
+                </article>
+            </div>
+
+            <small>Comunicados ilustrativos para demonstração.</small>
+        </section>
+
+         <section id="escola-em-dia" class="secao">
+            <h2>Escola em Dia</h2>
+            <p>Ajude a construir um ambiente escolar melhor!</p>
+
+            <form id="form-escola" class="formulario">
+
+                <label for="categoria">Categoria do problema:</label>
+                <select id="categoria" required>
+                    <option value="">Selecione uma categoria</option>
+                    <option>Infraestrutura</option>
+                    <option>Limpeza</option>
+                    <option>Iluminação</option>
+                    <option>Equipamentos</option>
+                    <option>Outros</option>
+                </select>
+
+                <label for="local">Local do problema:</label>
+                <input type="text" id="local"
+                       placeholder="Ex: Sala 05" required>
+
+                <label for="descricao">Descreva o problema:</label>
+                <textarea id="descricao" rows="5"
+                          placeholder="Conte o que aconteceu..."
+                          required></textarea>
+
+                <button type="submit">Enviar solicitação</button>
+
+                <p id="mensagem-escola" role="status"></p>
+
+            </form>
+
+            <small>Formulário demonstrativo. Nenhum dado será enviado à escola.</small>
+        </section>
+
+        <section id="eventos" class="secao">
+            <h2>Eventos Escolares</h2>
+            <p>Conheça as atividades que fazem parte da nossa escola.</p>
+
+            <div class="lista-informacoes">
+                <article class="item-informacao">
+                    <h3>Feira de Ciências</h3>
+                    <p>Apresentação de projetos científicos dos estudantes.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <h3>Jogos Escolares</h3>
+                    <p>Competições esportivas e integração entre turmas.</p>
+                </article>
+
+                <article class="item-informacao">
+                    <h3>Mostra Cultural</h3>
+                    <p>Apresentações artísticas e culturais.</p>
+                </article>
+            </div>
+
+            <small>Eventos ilustrativos para demonstração.</small>
+        </section>
+
+        <section id="voz-do-estudante" class="secao">
+            <h2>Voz do Estudante</h2>
+            <p>Sua opinião é importante para transformar nossa escola!</p>
+
+            <form id="form-voz" class="formulario">
+
+                <label for="tipo-voz">Tipo de manifestação:</label>
+                <select id="tipo-voz" required>
+                    <option value="">Selecione</option>
+                    <option>Sugestão</option>
+                    <option>Reclamação</option>
+                    <option>Elogio</option>
+                    <option>Ideia de projeto</option>
+                </select>
+
+                <label for="opiniao">Sua mensagem:</label>
+                <textarea id="opiniao" rows="5"
+                          placeholder="Compartilhe sua opinião..."
+                          required></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+
+                <p id="mensagem-voz" role="status"></p>
+
+            </form>
+
+            <small>Formulário demonstrativo. Nenhum dado será enviado à escola.</small>
+        </section>
+
+        <section id="justificativas" class="secao">
+            <h2>Justificativas de Ausência</h2>
+            <p>Espaço destinado à justificativa de faltas escolares.</p>
+
+            <form id="form-justificativa" class="formulario">
+
+                <label for="nome-aluno">Nome do estudante:</label>
+                <input type="text" id="nome-aluno" required>
+
+                <label for="turma">Turma:</label>
+                <input type="text" id="turma"
+                       placeholder="Ex: 2º ano A" required>
+
+                <label for="data-falta">Data da ausência:</label>
+                <input type="date" id="data-falta" required>
+
+                <label for="motivo">Motivo da ausência:</label>
+                <textarea id="motivo" rows="4" required></textarea>
+
+                <button type="submit">Enviar justificativa</button>
+
+                <p id="mensagem-justificativa" role="status"></p>
+
+            </form>
+
+            <small>Formulário demonstrativo. Nenhum dado será enviado à escola.</small>
+        </section>
+
+        <section id="criadoras" class="secao">
+            <h2>Sobre as Criadoras</h2>
+
+            <div class="item-informacao">
+                <h3>Conheça o Conecta Escola</h3>
+
+                <p>
+                    O Conecta Escola nasceu da necessidade de
+                    aproximar os estudantes da gestão escolar,
+                    utilizando a tecnologia como ferramenta de
+                    comunicação, organização e participação.
+                </p>
+
+                <p>
+                    Nosso objetivo é centralizar informações,
+                    facilitar o acesso aos serviços escolares
+                    e fortalecer o protagonismo estudantil.
+                </p>
+
+                <p>
+                    Acreditamos que a tecnologia pode contribuir
+                    para uma escola mais conectada, acessível,
+                    organizada e participativa.
+                </p>
+
+                <h3>Desenvolvedoras</h3>
+                <p>Melyssa Acioli e Júlia Beatriz.</p>
+
+                <span class="etiqueta">Projeto estudantil — 2026</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2026 Conecta Escola</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
